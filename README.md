@@ -79,20 +79,21 @@ v2와 v3 데이터셋을 사용해 YOLO26m을 학습하고 결과를 비교했�
 
 [YOLO26 실험 커밋]
 
-[1차] yolo26m - v2 - 35epoch (https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/fad5fd698aa1f0d1fb419ee7921a9fd6ba6266eb)
+[1차: yolo26m - v2 - 35epoch](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/fad5fd698aa1f0d1fb419ee7921a9fd6ba6266eb)
 
-[2차] yolo26m - v2 - 50epoch (https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/48794b795841b7f07321a1c135b4d25f489c1a4a)
+[2차: yolo26m - v2 - 50epoch](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/48794b795841b7f07321a1c135b4d25f489c1a4a)
 
-[3차] yolo26m - v3 - 35epoch, 50epoch (https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/e6b03f466639eb21c95c72ee9808e717223f7be6)
+[3차: yolo26m - v3 - 35epoch, 50epoch](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/e6b03f466639eb21c95c72ee9808e717223f7be6)
 
-[4차] yolo26l - v2 - 50epoch (https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/d252dfd9c473384d39cfaec81949bc0e63f76e92)
+[4차: yolo26l - v2 - 50epoch](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/d252dfd9c473384d39cfaec81949bc0e63f76e92)
 
 #### 학습률 탐색 및 회전 증강 실험
 
 Optuna를 이용해 YOLO26m의 학습률을 탐색했습니다. 이후 선택한 학습률을 사용해 회전 범위를 다르게 설정하고 검증 결과를 비교했습니다.
 
-[학습률 실험 커밋](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/d70fa2f7693b5a2ad472a4ed506e8937e21f7ea9)
-[회전 증강 실험 커밋](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/64f333170e0388768af74aa9cfc750f511b70c77)
+[학습률 탐색 실험](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/d70fa2f7693b5a2ad472a4ed506e8937e21f7ea9)
+
+[회전 증강 실험](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/64f333170e0388768af74aa9cfc750f511b70c77)
 
 ## 실험 결과 관리
 
