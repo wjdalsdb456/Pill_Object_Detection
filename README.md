@@ -83,7 +83,7 @@ AI Hub의 추가 조합 데이터를 확인하고, v4 학습셋에서 적게 등
 - 검증 이미지 326장
 - 검증셋은 v4와 동일하게 유지
 
-[v5 데이터 선별 및 구성 과정](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/v5_data_selection.md)
+[v5 데이터 선별 및 구성 과정](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/experiments/data/v5_data_selection.md)
 
 
 ### 2. ⚙️ 학습 및 제출 파일 생성 코드
@@ -142,8 +142,9 @@ YOLO26m으로 학습률과 에폭을 변경하며 실험했습니다. 100에폭�
 
 YOLO26n과 좌우 반전을 제외한 YOLO26m 실험도 진행했습니다.
 
-- [640·960·1280 입력 크기 비교](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/image_size_experiment.md)
-- [1280 후속 실험 — 모델 크기 및 좌우 반전 비교](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/resolution_1280_experiment.md)
+[640·960·1280 입력 크기 비교](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/experiments/models/image_size_experiment.md)
+
+[1280 후속 실험 — 모델 크기 및 좌우 반전 비교](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/experiments/models/resolution_1280_experiment.md)
 
 #### 데이터 증강 비교
 
@@ -187,6 +188,8 @@ YOLO26m 모델 2개와 YOLO12m 모델 1개의 예측을 결합하고,
 두 결과를 통해 검증셋에 맞춘 조합이 다른 데이터에서도 반드시
 더 좋은 결과를 내는 것은 아니라는 점을 확인했습니다.
 
+[WBF 앙상블 실험 과정](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/experiments/models/wbf_ensemble_experiment.md)
+
 #### D-FINE-M 적용 시도
 
 YOLO와 다른 구조의 모델을 비교하기 위해 D-FINE-M 적용을
@@ -196,6 +199,8 @@ YOLO와 다른 구조의 모델을 비교하기 위해 D-FINE-M 적용을
 1280 해상도와 배치 크기 4로도 학습을 시작했지만, 예상 학습 시간을
 고려해 중단했습니다. 검증을 완료하지 않아 기존 YOLO 모델과의
 성능 비교는 진행하지 못했습니다.
+
+[D-FINE-M 실험 시도 과정](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/experiments/models/dfine_experiment.md)
 
 ## 📊 실험 결과 관리
 
