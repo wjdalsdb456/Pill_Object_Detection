@@ -74,7 +74,7 @@ v2에서 사용하지 않은 이미지 중 오류 검사를 통과한 이미지�
 - 학습: 1,312장
 - 검증: 326장
 
-[v2 오류 탐색 및 v4 구성 과정](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/commit/fee9743b8fddc08a7c43a69dff13fc9ba0f1e704)
+[v2 오류 탐색 및 v4 구성 과정](https://github.com/wjdalsdb456/codeit16_beginner_project_team5/blob/experiment/experiments/data/v2_to_v4.md)
 
 #### v5 — 부족한 약 종류를 중심으로 학습 이미지 추가
 
